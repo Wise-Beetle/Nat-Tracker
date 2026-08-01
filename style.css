@@ -1,0 +1,98 @@
+/* Container styling */
+details {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-left: 30%;
+    margin-right: 30%;
+}
+
+/* Header summary styling */
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  font-weight: 600;
+  color: #1a202c;
+  cursor: pointer;
+  user-select: none;
+  list-style: none; /* Removes default triangle in modern browsers */
+  position: relative;
+}
+
+/* Removes default triangle in Safari/WebKit browsers */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Custom interactive arrow icon */
+summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #4a5568;
+  border-bottom: 2px solid #4a5568;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+
+/* Rotate arrow when open */
+details[open] summary::after {
+  transform: rotate(45deg);
+}
+
+/* Smooth fade-in for the content area */
+details::details-content {
+  opacity: 0;
+  padding: 0 16px 16px 16px;
+  color: #4a5568;
+  line-height: 1.6;
+  transition: opacity 0.3s ease, content-visibility 0.3s ease allow-discrete;
+}
+
+/* Target open state content */
+details[open]::details-content {
+  opacity: 1;
+}
+
+.counter{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    color: green;
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#heading{
+    margin-left: 30%;
+    margin-right: 30%;
+}
+p{
+    color: #4a556892;
+}
+.week{
+    border-left: 4px solid #4885bb;
+    padding: 12px 16px;
+    margin: 12px 0;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+}
+
+.week label{
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.week p{
+    margin: 8px 0;
+}

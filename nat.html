@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nat PLan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <style>
+    body {
+        font-family: "Roboto", sans-serif;
+    }
+    </style>
+</head>
+<body>
+    <div id="heading">
+        <h1>Year 1 Outer Banks Naturalist Study Plan</h1>
+
+        <p>
+        A year-long study plan designed to help build strong naturalist skills by focusing on the plants and animals commonly found in the Outer Banks region.
+        Each week focuses on a different taxonomic group or ecological category, ending with review weeks to combine and reinforce knowledge.
+        </p>
+    </div>
+
+    <details>
+    <summary id="weeks1">Module 1 — Coastal Bird Foundations <span class="counter" id="weeks1Counter">0</span></summary>
+
+    <div class="week">
+        <label for="gulls"><strong>Week 1:</strong> Gulls</label>
+        <input type="checkbox" class="weeks1" id="gulls" onchange="updateCheckCount('weeks1')">
+
+        <p><strong>Taxon:</strong> Family Laridae</p>
+
+        <p>
+            Learn the common gulls of the Outer Banks by focusing on size, mantle color, bill shape,
+            leg color, wing pattern, and age classes. Practice identifying adults and immature birds
+            using iNaturalist and photographs from local beaches.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="ternsskimmers"><strong>Week 2:</strong> Terns &amp; Skimmers</label>
+        <input type="checkbox" class="weeks1" id="ternsskimmers" onchange="updateCheckCount('weeks1')">
+
+        <p><strong>Taxon:</strong> Family Laridae (Terns) &amp; Family Rynchopidae (Skimmers)</p>
+
+        <p>
+            Study the graceful seabirds that patrol beaches and inlets. Learn to recognize species by
+            flight style, bill shape, plumage, and feeding behavior while observing nesting colonies
+            and foraging flocks.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="shorebirds"><strong>Week 3:</strong> Shorebirds</label>
+        <input type="checkbox" class="weeks1" id="shorebirds" onchange="updateCheckCount('weeks1')">
+
+        <p><strong>Taxon:</strong> Order Charadriiformes</p>
+
+        <p>
+            Focus on sandpipers, plovers, oystercatchers, and allies. Practice identifying birds by
+            body shape, bill length, leg color, feeding behavior, and habitat rather than relying only
+            on plumage.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="waterbirds"><strong>Week 4:</strong> Waterfowl &amp; Waterbirds</label>
+        <input type="checkbox" class="weeks1" id="waterbirds" onchange="updateCheckCount('weeks1')">
+
+        <p><strong>Taxon:</strong> Orders Anseriformes, Pelecaniformes &amp; Suliformes</p>
+
+        <p>
+            Learn the common ducks, geese, pelicans, cormorants, and grebes found in coastal waters.
+            Pay attention to silhouettes, swimming posture, seasonal plumage, and preferred habitats.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks2">Module 2 — Marsh &amp; Forest Birds <span class="counter" id="weeks2Counter">0</span></summary>
+
+    <div class="week">
+        <label for="herons"><strong>Week 5:</strong> Herons, Egrets &amp; Ibises</label>
+        <input type="checkbox" class="weeks2" id="herons" onchange="updateCheckCount('weeks2')">
+
+        <p><strong>Taxon:</strong> Family Ardeidae &amp; Family Threskiornithidae</p>
+
+        <p>
+            Become familiar with the elegant wading birds of marshes and tidal flats. Learn species by
+            neck posture, bill shape, leg color, size, and hunting behavior.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="pelicans"><strong>Week 6:</strong> Pelicans, Cormorants &amp; Osprey</label>
+        <input type="checkbox" class="weeks2" id="pelicans" onchange="updateCheckCount('weeks2')">
+
+        <p><strong>Taxon:</strong> Families Pelecanidae, Phalacrocoracidae &amp; Pandionidae</p>
+
+        <p>
+            Study the iconic fish-eating birds of the Outer Banks. Learn to distinguish soaring,
+            diving, and surface-feeding strategies while recognizing each species in flight.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="marshbirds"><strong>Week 7:</strong> Marsh Birds</label>
+        <input type="checkbox" class="weeks2" id="marshbirds" onchange="updateCheckCount('weeks2')">
+
+        <p><strong>Taxon:</strong> Families Rallidae, Icteridae &amp; Passerellidae</p>
+
+        <p>
+            Explore the secretive birds of salt marshes, including rails, marsh wrens, sparrows,
+            and blackbirds. Learn how habitat and vocalizations often provide the best clues to identification.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="songbirds"><strong>Week 8:</strong> Common Songbirds</label>
+        <input type="checkbox" class="weeks2" id="songbirds" onchange="updateCheckCount('weeks2')">
+
+        <p><strong>Taxon:</strong> Order Passeriformes</p>
+
+        <p>
+            Begin recognizing the most common backyard and maritime forest birds. Focus on shape,
+            posture, behavior, and songs instead of trying to memorize every species immediately.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks3">Module 3 — Raptors &amp; Coastal Vertebrates <span class="counter" id="weeks3Counter">0</span></summary>
+
+    <div class="week">
+        <label for="raptors"><strong>Week 9:</strong> Hawks &amp; Eagles</label>
+        <input type="checkbox" class="weeks3" id="raptors" onchange="updateCheckCount('weeks3')">
+
+        <p><strong>Taxon:</strong> Family Accipitridae</p>
+
+        <p>
+            Learn the common birds of prey of the Outer Banks by studying flight silhouettes,
+            wing shape, soaring behavior, tail patterns, and seasonal migration.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="owls"><strong>Week 10:</strong> Owls</label>
+        <input type="checkbox" class="weeks3" id="owls" onchange="updateCheckCount('weeks3')">
+
+        <p><strong>Taxon:</strong> Order Strigiformes</p>
+
+        <p>
+            Discover the nocturnal hunters of coastal forests. Learn their calls, preferred habitats,
+            and the field marks that separate the few owl species regularly encountered on the Outer Banks.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="woodpeckers"><strong>Week 11:</strong> Woodpeckers</label>
+        <input type="checkbox" class="weeks3" id="woodpeckers" onchange="updateCheckCount('weeks3')">
+
+        <p><strong>Taxon:</strong> Family Picidae</p>
+
+        <p>
+            Study the woodpeckers of maritime forests by learning their plumage patterns, size,
+            drumming sounds, and feeding behavior. Practice identifying them both visually and by ear.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="migrants"><strong>Week 12:</strong> Seasonal Migrants</label>
+        <input type="checkbox" class="weeks3" id="migrants" onchange="updateCheckCount('weeks3')">
+
+        <p><strong>Taxon:</strong> Multiple Bird Orders</p>
+
+        <p>
+            Explore why the Outer Banks is one of North America's great migration corridors.
+            Learn how migration changes bird diversity throughout the year and practice identifying
+            unfamiliar visitors using habitat and behavior.
+        </p>
+    </div>
+
+</details>
+
+<details>
+    <summary id="weeks4">Module 4 — Coastal Vertebrates <span class="counter" id="weeks4Counter">0</span></summary>
+
+    <div class="week">
+        <label for="marinemammals"><strong>Week 13:</strong> Marine Mammals</label>
+        <input type="checkbox" class="weeks4" id="marinemammals" onchange="updateCheckCount('weeks4')">
+
+        <p><strong>Taxon:</strong> Class Mammalia (Cetacea & Carnivora)</p>
+
+        <p>
+            Learn the dolphins, whales, seals, and other marine mammals that occur along the Outer Banks.
+            Focus on body shape, dorsal fins, surfacing behavior, and seasonal occurrence.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="landmammals"><strong>Week 14:</strong> Land Mammals</label>
+        <input type="checkbox" class="weeks4" id="landmammals" onchange="updateCheckCount('weeks4')">
+
+        <p><strong>Taxon:</strong> Class Mammalia</p>
+
+        <p>
+            Study the common mammals of maritime forests, marshes, and neighborhoods, including deer,
+            foxes, raccoons, otters, rabbits, and squirrels. Learn to identify tracks, scat,
+            and other signs as well as the animals themselves.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="turtles"><strong>Week 15:</strong> Turtles</label>
+        <input type="checkbox" class="weeks4" id="turtles" onchange="updateCheckCount('weeks4')">
+
+        <p><strong>Taxon:</strong> Order Testudines</p>
+
+        <p>
+            Learn the sea turtles that nest on the Outer Banks as well as the freshwater turtles
+            found in ponds and marshes. Focus on shell shape, habitat, and conservation.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="reptilesamphibians"><strong>Week 16:</strong> Snakes, Lizards, Frogs &amp; Toads</label>
+        <input type="checkbox" class="weeks4" id="reptilesamphibians" onchange="updateCheckCount('weeks4')">
+
+        <p><strong>Taxon:</strong> Orders Squamata & Anura</p>
+
+        <p>
+            Become familiar with the reptiles and amphibians of coastal North Carolina.
+            Learn which species are common, harmless, venomous, and how habitat influences where they are found.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks5">Module 5 — Coastal Plants <span class="counter" id="weeks5Counter">0</span></summary>
+
+    <div class="week">
+        <label for="duneplants"><strong>Week 17:</strong> Dune Plants</label>
+        <input type="checkbox" class="weeks5" id="duneplants" onchange="updateCheckCount('weeks5')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae</p>
+
+        <p>
+            Explore the hardy plants that stabilize the dunes. Learn how these species survive salt,
+            wind, shifting sand, and drought while protecting the coastline.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="saltmarshplants"><strong>Week 18:</strong> Salt Marsh Plants</label>
+        <input type="checkbox" class="weeks5" id="saltmarshplants" onchange="updateCheckCount('weeks5')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae</p>
+
+        <p>
+            Study the grasses, succulents, and flowering plants that dominate tidal marshes.
+            Learn how they tolerate flooding and high salinity while supporting entire ecosystems.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="foresttrees"><strong>Week 19:</strong> Maritime Forest Trees</label>
+        <input type="checkbox" class="weeks5" id="foresttrees" onchange="updateCheckCount('weeks5')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae</p>
+
+        <p>
+            Learn the dominant trees of maritime forests, including oaks, pines, cedars,
+            hollies, and wax myrtles. Focus on bark, leaves, buds, and overall growth form.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="shrubs"><strong>Week 20:</strong> Shrubs, Vines &amp; Poisonous Plants</label>
+        <input type="checkbox" class="weeks5" id="shrubs" onchange="updateCheckCount('weeks5')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae</p>
+
+        <p>
+            Study common shrubs, climbing vines, and poisonous plants. Learn to recognize species
+            that provide wildlife food as well as those you should avoid touching.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks6">Module 6 — Coastal Marine Life <span class="counter" id="weeks6Counter">0</span></summary>
+
+    <div class="week">
+        <label for="ghostcrabs"><strong>Week 21:</strong> Ghost &amp; Mole Crabs</label>
+        <input type="checkbox" class="weeks6" id="ghostcrabs" onchange="updateCheckCount('weeks6')">
+
+        <p><strong>Taxon:</strong> Order Decapoda</p>
+
+        <p>
+            Learn the beach-dwelling crustaceans that are among the most visible invertebrates
+            on the Outer Banks. Observe their burrows, behavior, and ecological roles.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="horseshoecrabs"><strong>Week 22:</strong> Horseshoe Crabs</label>
+        <input type="checkbox" class="weeks6" id="horseshoecrabs" onchange="updateCheckCount('weeks6')">
+
+        <p><strong>Taxon:</strong> Class Xiphosura</p>
+
+        <p>
+            Discover one of Earth's oldest surviving animal lineages. Learn about spawning,
+            anatomy, conservation, and the important relationship between horseshoe crabs
+            and migrating shorebirds.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="mollusks"><strong>Week 23:</strong> Shells, Snails &amp; Bivalves</label>
+        <input type="checkbox" class="weeks6" id="mollusks" onchange="updateCheckCount('weeks6')">
+
+        <p><strong>Taxon:</strong> Phylum Mollusca</p>
+
+        <p>
+            Learn the common mollusks of beaches, marshes, and estuaries. Practice identifying
+            shells while also learning about the living animals that produced them.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="fish"><strong>Week 24:</strong> Common Coastal Fish</label>
+        <input type="checkbox" class="weeks6" id="fish" onchange="updateCheckCount('weeks6')">
+
+        <p><strong>Taxon:</strong> Class Actinopterygii</p>
+
+        <p>
+            Become familiar with the fish most often encountered from piers, beaches,
+            marshes, and aquariums. Focus on body shape, fin placement, habitat, and feeding ecology.
+        </p>
+    </div>
+
+</details>
+
+<details>
+    <summary id="weeks7">Module 7 — Coastal Fish &amp; Marine Predators <span class="counter" id="weeks7Counter">0</span></summary>
+
+    <div class="week">
+        <label for="sharks"><strong>Week 25:</strong> Sharks</label>
+        <input type="checkbox" class="weeks7" id="sharks" onchange="updateCheckCount('weeks7')">
+
+        <p><strong>Taxon:</strong> Subclass Elasmobranchii (Sharks)</p>
+
+        <p>
+            Study the sharks found along the Outer Banks. Learn identification through body shape,
+            fins, teeth, habitat, and behavior while understanding their ecological role as apex predators.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="rays"><strong>Week 26:</strong> Rays &amp; Skates</label>
+        <input type="checkbox" class="weeks7" id="rays" onchange="updateCheckCount('weeks7')">
+
+        <p><strong>Taxon:</strong> Subclass Elasmobranchii (Batoidea)</p>
+
+        <p>
+            Learn the flat-bodied relatives of sharks. Focus on wing shape, tail structure,
+            habitat, and how different rays use coastal waters and sandy bottoms.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="surfzonefish"><strong>Week 27:</strong> Surf Zone &amp; Pier Fish</label>
+        <input type="checkbox" class="weeks7" id="surfzonefish" onchange="updateCheckCount('weeks7')">
+
+        <p><strong>Taxon:</strong> Class Actinopterygii</p>
+
+        <p>
+            Identify common nearshore fish using body shape, fin arrangement, coloration,
+            and habitat. Learn how fish communities change between beaches, piers, and inlets.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="fishbiology"><strong>Week 28:</strong> Fish Biology &amp; Review</label>
+        <input type="checkbox" class="weeks7" id="fishbiology" onchange="updateCheckCount('weeks7')">
+
+        <p><strong>Taxon:</strong> Classes Chondrichthyes &amp; Actinopterygii</p>
+
+        <p>
+            Review coastal fish identification while learning anatomy, adaptations, feeding methods,
+            migration, and the ecological connections between fish and other marine organisms.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks8">Module 8 — Coastal Invertebrates <span class="counter" id="weeks8Counter">0</span></summary>
+
+    <div class="week">
+        <label for="crustaceans"><strong>Week 29:</strong> Crustaceans</label>
+        <input type="checkbox" class="weeks8" id="crustaceans" onchange="updateCheckCount('weeks8')">
+
+        <p><strong>Taxon:</strong> Subphylum Crustacea</p>
+
+        <p>
+            Explore crabs, shrimp, barnacles, and other crustaceans. Learn anatomy such as claws,
+            carapace shape, legs, and adaptations to beaches, marshes, and estuaries.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="marineworms"><strong>Week 30:</strong> Marine Worms &amp; Burrowing Animals</label>
+        <input type="checkbox" class="weeks8" id="marineworms" onchange="updateCheckCount('weeks8')">
+
+        <p><strong>Taxon:</strong> Phyla Annelida &amp; related marine invertebrates</p>
+
+        <p>
+            Learn about the hidden animals living beneath sand and mud. Study their ecological roles
+            as decomposers, filter feeders, and prey for coastal birds and fish.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="jellyfish"><strong>Week 31:</strong> Jellyfish &amp; Cnidarians</label>
+        <input type="checkbox" class="weeks8" id="jellyfish" onchange="updateCheckCount('weeks8')">
+
+        <p><strong>Taxon:</strong> Phylum Cnidaria</p>
+
+        <p>
+            Identify common jellyfish, sea anemones, and related animals. Learn about stinging cells,
+            life cycles, blooms, and their importance in marine food webs.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="echinoderms"><strong>Week 32:</strong> Echinoderms &amp; Other Marine Invertebrates</label>
+        <input type="checkbox" class="weeks8" id="echinoderms" onchange="updateCheckCount('weeks8')">
+
+        <p><strong>Taxon:</strong> Phylum Echinodermata</p>
+
+        <p>
+            Study sea stars, sea urchins, and other marine invertebrates. Learn how these animals
+            move, feed, and contribute to coastal ecosystems.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks9">Module 9 — Terrestrial Arthropods <span class="counter" id="weeks9Counter">0</span></summary>
+
+    <div class="week">
+        <label for="butterflies"><strong>Week 33:</strong> Butterflies &amp; Moths</label>
+        <input type="checkbox" class="weeks9" id="butterflies" onchange="updateCheckCount('weeks9')">
+
+        <p><strong>Taxon:</strong> Order Lepidoptera</p>
+
+        <p>
+            Learn the butterflies and moths of coastal habitats. Focus on wing patterns,
+            host plants, behavior, and the differences between daytime and nighttime species.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="dragonflies"><strong>Week 34:</strong> Dragonflies &amp; Damselflies</label>
+        <input type="checkbox" class="weeks9" id="dragonflies" onchange="updateCheckCount('weeks9')">
+
+        <p><strong>Taxon:</strong> Order Odonata</p>
+
+        <p>
+            Study these aerial predators around ponds, marshes, and wetlands. Learn identification
+            through wing patterns, body shape, behavior, and habitat.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="beetles"><strong>Week 35:</strong> Beetles &amp; True Bugs</label>
+        <input type="checkbox" class="weeks9" id="beetles" onchange="updateCheckCount('weeks9')">
+
+        <p><strong>Taxon:</strong> Orders Coleoptera &amp; Hemiptera</p>
+
+        <p>
+            Explore two of the largest insect groups. Learn major body differences, feeding styles,
+            and how to separate beetles from other insects.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="pollinators"><strong>Week 36:</strong> Bees, Wasps, Ants &amp; Other Insects</label>
+        <input type="checkbox" class="weeks9" id="pollinators" onchange="updateCheckCount('weeks9')">
+
+        <p><strong>Taxon:</strong> Order Hymenoptera &amp; other Insecta</p>
+
+        <p>
+            Study pollinators and social insects. Learn the differences between bees, wasps,
+            and ants while understanding their ecological importance.
+        </p>
+    </div>
+
+</details>
+
+<details>
+    <summary id="weeks10">Module 10 — Plants, Fungi &amp; Hidden Biodiversity <span class="counter" id="weeks10Counter">0</span></summary>
+
+    <div class="week">
+        <label for="wildflowers"><strong>Week 37:</strong> Wildflowers &amp; Flowering Plants</label>
+        <input type="checkbox" class="weeks10" id="wildflowers" onchange="updateCheckCount('weeks10')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae (Angiosperms)</p>
+
+        <p>
+            Learn the flowering plants of dunes, marshes, forests, and disturbed areas. Focus on
+            leaf shape, flower structure, growth form, and habitat instead of memorizing names alone.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="aquaticplants"><strong>Week 38:</strong> Aquatic Plants, Algae &amp; Seaweeds</label>
+        <input type="checkbox" class="weeks10" id="aquaticplants" onchange="updateCheckCount('weeks10')">
+
+        <p><strong>Taxon:</strong> Kingdom Plantae &amp; Various Algal Groups</p>
+
+        <p>
+            Explore plants and algae found in ponds, marshes, bays, and the ocean. Learn how
+            aquatic producers support coastal food webs.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="fungi"><strong>Week 39:</strong> Fungi &amp; Lichens</label>
+        <input type="checkbox" class="weeks10" id="fungi" onchange="updateCheckCount('weeks10')">
+
+        <p><strong>Taxon:</strong> Kingdom Fungi</p>
+
+        <p>
+            Study mushrooms, molds, and lichens of the Outer Banks. Learn basic identification,
+            ecological roles, decomposition, and the relationship between fungi and plants.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="mosses"><strong>Week 40:</strong> Mosses, Ferns &amp; Non-Flowering Plants</label>
+        <input type="checkbox" class="weeks10" id="mosses" onchange="updateCheckCount('weeks10')">
+
+        <p><strong>Taxon:</strong> Bryophytes &amp; Seedless Vascular Plants</p>
+
+        <p>
+            Learn about smaller plants often overlooked by beginners. Explore how mosses and ferns
+            survive in coastal forests and wetlands.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks11">Module 11 — Small Terrestrial Animals <span class="counter" id="weeks11Counter">0</span></summary>
+
+    <div class="week">
+        <label for="spiders"><strong>Week 41:</strong> Spiders &amp; Arachnids</label>
+        <input type="checkbox" class="weeks11" id="spiders" onchange="updateCheckCount('weeks11')">
+
+        <p><strong>Taxon:</strong> Class Arachnida</p>
+
+        <p>
+            Learn the spiders and other arachnids found in coastal habitats. Focus on web type,
+            body structure, behavior, and ecological importance as predators.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="otherarthropods"><strong>Week 42:</strong> Other Arthropods</label>
+        <input type="checkbox" class="weeks11" id="otherarthropods" onchange="updateCheckCount('weeks11')">
+
+        <p><strong>Taxon:</strong> Phylum Arthropoda</p>
+
+        <p>
+            Explore centipedes, millipedes, isopods, and other overlooked animals.
+            Learn how to recognize major arthropod groups in the field.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="microfauna"><strong>Week 43:</strong> Soil Life &amp; Microfauna</label>
+        <input type="checkbox" class="weeks11" id="microfauna" onchange="updateCheckCount('weeks11')">
+
+        <p><strong>Taxon:</strong> Multiple Microscopic &amp; Small Animal Groups</p>
+
+        <p>
+            Investigate the hidden biodiversity beneath your feet. Learn about decomposers,
+            tiny predators, and the organisms that keep ecosystems functioning.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="animaltracks"><strong>Week 44:</strong> Animal Tracking &amp; Field Signs</label>
+        <input type="checkbox" class="weeks11" id="animaltracks" onchange="updateCheckCount('weeks11')">
+
+        <p><strong>Taxon:</strong> Multiple Animal Groups</p>
+
+        <p>
+            Practice identifying wildlife without seeing the animal. Study tracks, scat,
+            feathers, shells, nests, burrows, and feeding signs.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks12">Module 12 — Ecosystem Ecology &amp; Naturalist Skills <span class="counter" id="weeks12Counter">0</span></summary>
+
+    <div class="week">
+        <label for="marshsystems"><strong>Week 45:</strong> Salt Marsh Ecology</label>
+        <input type="checkbox" class="weeks12" id="marshsystems" onchange="updateCheckCount('weeks12')">
+
+        <p><strong>Taxon:</strong> Coastal Ecosystem</p>
+
+        <p>
+            Study how marsh plants, fish, birds, invertebrates, and tides interact.
+            Learn to identify a habitat by its entire community rather than individual species.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="dunesystems"><strong>Week 46:</strong> Beach &amp; Dune Ecology</label>
+        <input type="checkbox" class="weeks12" id="dunesystems" onchange="updateCheckCount('weeks12')">
+
+        <p><strong>Taxon:</strong> Coastal Ecosystem</p>
+
+        <p>
+            Explore the harsh environment of beaches and dunes. Learn how animals and plants survive
+            wind, salt, waves, and shifting sands.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="forestsystems"><strong>Week 47:</strong> Maritime Forest Ecology</label>
+        <input type="checkbox" class="weeks12" id="forestsystems" onchange="updateCheckCount('weeks12')">
+
+        <p><strong>Taxon:</strong> Coastal Forest Ecosystem</p>
+
+        <p>
+            Study the forests behind the dunes and the communities they support, from trees and
+            fungi to birds, insects, and mammals.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="citizenscience"><strong>Week 48:</strong> iNaturalist &amp; Citizen Science</label>
+        <input type="checkbox" class="weeks12" id="citizenscience" onchange="updateCheckCount('weeks12')">
+
+        <p><strong>Taxon:</strong> All Taxa</p>
+
+        <p>
+            Learn how to make high-quality observations, write useful notes, photograph organisms,
+            and contribute valuable biodiversity data.
+        </p>
+    </div>
+
+</details>
+
+
+<details>
+    <summary id="weeks13">Module 13 — Naturalist Capstone <span class="counter" id="weeks13Counter">0</span></summary>
+
+    <div class="week">
+        <label for="identificationchallenge"><strong>Week 49:</strong> Identification Challenge</label>
+        <input type="checkbox" class="weeks13" id="identificationchallenge" onchange="updateCheckCount('weeks13')">
+
+        <p><strong>Taxon:</strong> All Taxa</p>
+
+        <p>
+            Test your identification skills with mixed observations from birds, plants, insects,
+            marine life, and other groups.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="habitatinventory"><strong>Week 50:</strong> Habitat Inventory</label>
+        <input type="checkbox" class="weeks13" id="habitatinventory" onchange="updateCheckCount('weeks13')">
+
+        <p><strong>Taxon:</strong> Community Ecology</p>
+
+        <p>
+            Conduct a complete survey of a local habitat and document its biodiversity,
+            dominant species, and ecological relationships.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="seasonreview"><strong>Week 51:</strong> Year Review &amp; Species Master List</label>
+        <input type="checkbox" class="weeks13" id="seasonreview" onchange="updateCheckCount('weeks13')">
+
+        <p><strong>Taxon:</strong> All Taxa</p>
+
+        <p>
+            Review your notes, observations, photographs, and identifications.
+            Create a personal Outer Banks species checklist and identify areas for continued study.
+        </p>
+    </div>
+
+    <div class="week">
+        <label for="bioblitz"><strong>Week 52:</strong> Outer Banks Bioblitz</label>
+        <input type="checkbox" class="weeks13" id="bioblitz" onchange="updateCheckCount('weeks13')">
+
+        <p><strong>Taxon:</strong> All Life</p>
+
+        <p>
+            Finish the year by completing your own biodiversity survey. Record as many species as
+            possible and use everything learned throughout the year.
+        </p>
+    </div>
+
+</details>
+    
+</body>
+<script>
+    let checkedCHK = 0;
+    // Load saved checkboxes when page opens
+    document.querySelectorAll("input[type='checkbox']").forEach(box => {
+        let saved = localStorage.getItem(box.id);
+
+        if (saved === "true") {
+            box.checked = true;
+            checkedCHK++;
+            if (checkedCHK <= 4) {
+                document.getElementById(box.className + 'Counter').textContent = `${checkedCHK}/4`;                
+            }
+            else{
+                updateCheckCount(box.className)
+            }
+
+        }
+
+
+        box.addEventListener("change", () => {
+            localStorage.setItem(box.id, box.checked);
+        });
+
+    });
+
+    function updateCheckCount(className)
+    {
+        document.getElementById(className).style.backgroundColor = "white";
+
+        const checkboxes = document.querySelectorAll("." + className);
+
+        let checked = 0;
+
+        checkboxes.forEach(box => {
+            if (box.checked)
+            {
+                checked++;
+                console.log(box.id);
+                document.getElementById(className + 'Counter').textContent = `${checked}/${checkboxes.length}`;
+            }
+        });
+
+        console.log(`Total checked: ${checked}`);
+        
+        if (checked == 0)
+        {
+            document.getElementById(className + 'Counter').textContent = '0';
+        }
+
+        if (checked == 4)
+        {
+            document.getElementById(className).style.backgroundColor = "rgba(64, 255, 0, 0.386)";
+        }
+    }
+
+
+</script>
+</html>
